@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "page-pulse-tools": {
+      "command": "node",
+      "args": [
+        "./tools/mcp-server.js"
+      ],
+      "env": {
+        "PAGE_PULSE_TOKEN": "${PAGE_PULSE_TOKEN}"
+      }
+    }
+  }
+}
